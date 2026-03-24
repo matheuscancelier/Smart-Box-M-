@@ -1,0 +1,291 @@
+header {
+
+            background-color: #ffffff;
+
+            color: rgb(0, 0, 0);
+
+            padding: 15px 15px;
+
+            display: flex;
+
+            /* Permite colocar o H1 e o NAV lado a lado */
+
+            justify-content: space-between;
+
+            /* Distribui o logo à esquerda e o menu à direita */
+
+            align-items: center;
+
+            box-shadow: 0 4px 4px rgb(25, 138, 190);
+
+            /* Sombra suave para profundidade */
+
+        }
+
+        .banner-image {
+    width: 100%;
+    height: 850px;
+    /* Altura fixa para as imagens */
+    object-fit: cover;
+    /* Garante que a imagem preencha o espaço sem distorcer */
+    border-bottom: 1px solid #eee;
+}
+
+        header h1 {
+
+            margin: 0;
+
+            font-size: 1.4em;
+
+            letter-spacing: 2px;
+
+        }
+           /* 2. Estilizando o NAV (Menu de Navegação) */
+
+        nav ul {
+
+            list-style: none;
+
+            /* Remove os marcadores de lista */
+
+            padding: 1;
+
+            margin: 1;
+
+            display: flex;
+
+            /* Coloca os itens do menu na horizontal */
+
+        }
+
+        nav li {
+
+            margin-left: 26px;
+
+            /* Espaçamento entre os itens do menu */
+
+        }
+         /* 3. Estilizando os Links */
+
+        nav a {
+
+            color: rgb(0, 0, 0);
+
+            text-decoration: none;
+
+            /* Remove o sublinhado padrão */
+
+            font-weight: bold;
+
+            padding: 6px 0;
+
+            transition: color 0.5s;
+
+            /* Adiciona transição suave para o hover */
+
+        }
+
+        nav a:hover {
+
+            color: #2d4bd4;
+
+            border-bottom: 2.5px solid #1831c2;
+
+            /* Linha de destaque ao passar o mouse */
+
+        }
+
+ s
+
+        /* Estilo básico para o corpo da página */
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            margin: 0.3;
+
+            padding: 0.3;
+
+            background-color: #1595df;
+
+        }
+
+        .featured-cars {
+    padding: 50px 20px;
+    background-color: #f4f4f4; /* Fundo cinza claro, como no Figma */
+    text-align: center; /* Centraliza o título */
+}
+
+.featured-cars h2 {
+    font-size: 2.5em;
+    color: #000000; /* Cor do título, pode ser a cor principal da marca */
+    margin-bottom: 40px;
+}
+
+
+/* --- Container dos Cards --- */
+.card-container {
+    display: flex;
+    flex-wrap: wrap; /* Permite que os cards quebrem para a próxima linha */
+    justify-content: center; /* Centraliza os cards */
+    gap: 30px; /* Espaçamento entre os cards */
+    max-width: 1200px; /* Limita a largura máxima do container */
+    margin: 0 auto;
+}
+
+/* --- Estilo de Cada Card de Carro --- */
+.car-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    overflow: hidden; /* Garante que a imagem não vaze do card */
+    width: 320px; /* Largura fixa para o card (ajuste se necessário) */
+    display: flex; /* Para flexibilizar o conteúdo interno */
+    flex-direction: column; /* Conteúdo em coluna (imagem, texto, botão) */
+    transition: transform 0.3s ease; /* Efeito suave no hover */
+}
+
+.car-card:hover {
+    transform: translateY(-5px); /* Leve levantada no hover */
+}
+
+.car-image {
+    width: 100%;
+    height: 200px; /* Altura fixa para as imagens */
+    object-fit: cover; /* Garante que a imagem preencha o espaço sem distorcer */
+    border-bottom: 1px solid #eee;
+}
+
+.card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Permite que o conteúdo ocupe o espaço restante */
+}
+
+.car-card h3 {
+    font-size: 1.4em;
+    color: #003366;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.car-card p {
+    font-size: 0.95em;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    flex-grow: 1; /* Permite que o parágrafo ocupe mais espaço */
+}
+
+/* --- Responsividade para Telas Menores --- */
+@media (max-width: 1024px) {
+    .car-card {
+        width: 45%; /* Duas colunas em telas médias */
+        min-width: 300px; /* Garante que não fique muito pequeno */
+    }
+}
+
+@media (max-width: 768px) {
+    .car-card {
+        width: 90%; /* Uma coluna em telas pequenas */
+    }
+    .featured-cars h2 {
+        font-size: 2em;
+    }
+}
+
+ body {
+
+            font-family: Arial, sans-serif;
+
+            margin: 0.3;
+
+            padding: 0.3;
+
+            background-color: #ffffff;
+
+        }
+
+        footer {
+    background-color: #3a69ce; 
+    color: #f4f4f4; 
+    padding: 30px 20px 0; 
+    border-top: 14px solid #2f94ad; 
+}
+
+.footer-content {
+    display: flex; 
+    justify-content: space-around; 
+    flex-wrap: wrap; 
+    max-width: 1200px; 
+    margin: 0 auto;
+    padding-bottom: 20px;
+}
+
+.footer-section {
+    width: 25%; 
+    min-width: 300px; 
+    margin-bottom: 25px;
+}
+
+.footer-section h3 {
+    color: #23aad3; 
+    border-bottom: 3px solid #194dad;
+    padding-bottom: 12px;
+    margin-bottom: 11px;
+    font-size: 1.5em;
+}
+
+/* --- 2. Estilização da Coluna de Links e Contato (Ajustada) --- */
+.quick-links ul,
+.social-legal ul { /* Aplicado também aos links legais */
+    list-style: none;
+    padding: 1;
+}
+
+.quick-links a,
+.contact-info a,
+.social-links a,
+.social-legal a { /* Todos os links do footer */
+    color: #ffffff;
+    text-decoration: none;
+    line-height: 2;
+    transition: color 0.4s;
+}
+
+.quick-links a:hover,
+.contact-info a:hover,
+.social-links a:hover,
+.social-legal a:hover {
+    color: #2775ce; 
+}
+
+/* Estiliza o texto de contato */
+.contact-info p {
+    margin-bottom: 15px;
+}
+
+/* Remove qualquer regra CSS que tenha:
+    .contact-icon
+    .social-icon
+    .footer-section p i
+   para garantir que não haja rastros de ícones.
+*/
+
+/* --- 3. Estilização dos Links Sociais (Novo) --- */
+.social-links a {
+    /* Define o espaçamento entre os links */
+    margin: 0 7px; 
+    white-space: nowrap;
+}
+
+/* --- 4. Estilização da Linha Inferior (Bottom) (Sem Alteração) --- */
+.footer-bottom {
+    text-align: center;
+    padding: 35px 0;
+    border-top: 2px solid #201c1c;
+    font-size: 1em;
+}
